@@ -22,6 +22,29 @@
 */
 window.PROJECTS = [
   {
+    id: "haunting-of-witchlight",
+    title: "The Haunting of Witchlight",
+    year: 2026,
+    kind: "Game",
+    summary:
+      "A haunted-house party game for one TV and everyone's phones, where one of the players is secretly the traitor.",
+    description:
+      "Everyone watches one shared screen and plays from their own phone or computer in the browser, with nothing to install. The explorers wander a place built room by room from a shuffled deck, until the haunt begins and one of them is secretly working against the rest. There are two places so far, a mansion and a lighthouse, with eleven haunts between them. It is in development, heading for its first playtests with real people in December 2026.",
+    highlights: [
+      "Each game room is one Cloudflare Durable Object holding the whole game, so the TV and every phone stay in step over WebSockets with no server to look after.",
+      "Content is data. A place is a folder of JSON (rooms, cards, haunts) plus one line of code, and a haunt is assembled from optional parts such as candles, relics, banishing or a round limit.",
+      "The traitor's identity never reaches the TV or a hero's phone, and the tests check that it doesn't.",
+      "Bots are real players at three levels. They play whole games on either side, using only what their own phone would show.",
+      "A balance simulator plays hundreds of games of every haunt at every table size, and each haunt is tuned until the heroes win 40 to 60 percent of them.",
+      "Written with Claude Code one pull request at a time, with over 3,000 automated tests. The art, music and sounds were made with PixelLab and checked against a style anchor for each set.",
+    ],
+    stack: ["TypeScript", "Phaser 3", "Vite", "Cloudflare Workers", "Durable Objects", "Vitest", "PixelLab", "Claude Code"],
+    links: [
+      { label: "Website", url: "https://benjaminwhiting.github.io/haunting-of-witchlight-site/" },
+    ],
+    image: "assets/shots/haunting-of-witchlight.webp",
+  },
+  {
     id: "fun-with-fishtanks",
     title: "Fun with Fishtanks",
     year: 2026,

@@ -35,7 +35,7 @@ window.PROJECTS = [
       "A raised diorama camera over a world rendered at a third of the screen's resolution, under a crisp full-resolution interface made of in-world objects: a leather journal, a brass astrolabe, paper catch cards.",
       "Fifteen fish species, each a model built by a Blender script with its own body plan and fins, then rendered as a naturalist's plate for the journal.",
       "The trees are grown in Blender by script too, from a branching skeleton with leaf clumps. They can be chopped down, and every felled tree is saved.",
-      "The cat never speaks. It acts out how it feels with its body and a small inked symbol, from a hop on a bite to a shiver after a swim.",
+      "The cat shows how it feels with its whole body: a hop with its ears up on a bite, a lean back on a hooked fish, a slump when one gets away, a shiver after a swim.",
       "Built with Claude Code in small steps, each one checked against screenshots the game takes of itself from the command line.",
     ],
     stack: ["Godot 4.5", "GDScript", "Blender", "Claude Code"],

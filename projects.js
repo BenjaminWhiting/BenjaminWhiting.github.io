@@ -27,9 +27,9 @@ window.PROJECTS = [
     year: 2026,
     kind: "Game",
     summary:
-      "A cozy night-time fishing game on a glowing shore that grows from a seed.",
+      "A cozy fishing game for the hours after dark.",
     description:
-      "You play a small white cat with a rod, an axe, a lantern and a journal, on a shore that grows from a seed. At night the fish show as streaks of light under the water, so you pick the one you want, cast beside it and read the bobber. Everything you land goes in the journal as a painted plate with a line of lore, while shapes with pale eyes watch from the dark and back away from the lantern. It is a solo project, still in development, with no public download yet.",
+      "You play a small white cat with a rod, an axe, a lantern and a journal. At night the fish glow under the water, so you pick the one you want, cast beside it and wait for the bite. Everything you land goes in your journal, while shapes with pale eyes watch from the dark and back away from the lantern. It is a solo project, still in development.",
     stack: ["Godot 4.5", "GDScript", "Blender", "Claude Code"],
     links: [
       { label: "Website", url: "https://benjaminwhiting.github.io/Tidelight-site/" },

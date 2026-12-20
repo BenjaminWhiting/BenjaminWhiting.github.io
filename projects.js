@@ -22,6 +22,21 @@
 */
 window.PROJECTS = [
   {
+    id: "ironheist",
+    title: "Ironheist",
+    year: 2026,
+    kind: "Game",
+    summary:
+      "A co-op train robbery for up to four frog outlaws.",
+    description:
+      "You and up to three friends ride up on giant frogs, leap onto the caboose and fight car by car toward the engine, grabbing loot, hauling strongboxes and blowing the vault as you go. Make it back before the trains part, or beat the conductor guarding the cab and take the whole train. Each player sets up their own outlaws, picks a gun and kit before every heist, and spends their share on skills. It is a solo project, an early prototype still in development.",
+    stack: ["Godot 4.8", "GDScript", "Blender", "Claude Code"],
+    links: [
+      { label: "Website", url: "https://benjaminwhiting.github.io/Ironheist-site/" },
+    ],
+    image: "assets/shots/ironheist.webp",
+  },
+  {
     id: "tidelight",
     title: "Tidelight",
     year: 2026,

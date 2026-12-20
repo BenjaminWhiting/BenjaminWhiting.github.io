@@ -29,7 +29,7 @@ window.PROJECTS = [
     summary:
       "A co-op train robbery for up to four frog outlaws.",
     description:
-      "You and up to three friends ride up on giant frogs, leap onto the caboose and fight car by car toward the engine, grabbing loot, hauling strongboxes and blowing the vault as you go. Make it back before the trains part, or beat the conductor guarding the cab and take the whole train. Each player sets up their own outlaws, picks a gun and kit before every heist, and spends their share on skills. It is a solo project, an early prototype still in development.",
+      "You and up to three friends ride up on giant frogs, leap onto the caboose and fight car by car toward the engine, grabbing loot, hauling strongboxes and blowing the vault as you go. Make it back before the trains part, or beat the conductor guarding the cab and take the whole train. Each player sets up their own outlaws, picks a gun and kit before every heist, and spends their share on skills. It is an early prototype, still in development.",
     stack: ["Godot 4.8", "GDScript", "Blender", "Claude Code"],
     links: [
       { label: "Website", url: "https://benjaminwhiting.github.io/Ironheist-site/" },
@@ -44,7 +44,7 @@ window.PROJECTS = [
     summary:
       "A cozy fishing game for the hours after dark.",
     description:
-      "You play a small white cat with a rod, an axe, a lantern and a journal. At night the fish glow under the water, so you pick the one you want, cast beside it and wait for the bite. Everything you land goes in your journal, while shapes with pale eyes watch from the dark and back away from the lantern. It is a solo project, still in development.",
+      "You play a small white cat with a rod, an axe, a lantern and a journal. At night the fish glow under the water, so you pick the one you want, cast beside it and wait for the bite. Everything you land goes in your journal, while shapes with pale eyes watch from the dark and back away from the lantern. It is still in development.",
     stack: ["Godot 4.5", "GDScript", "Blender", "Claude Code"],
     links: [
       { label: "Website", url: "https://benjaminwhiting.github.io/Tidelight-site/" },
@@ -90,7 +90,7 @@ window.PROJECTS = [
     summary:
       "A first-person ramen shop on a rainy, neon city block full of yokai.",
     description:
-      "You are a ramen chef who sleeps in a cardboard box behind your own shop. Each night you walk the block to buy ingredients, prep the kitchen, flip the sign to OPEN, and cook every bowl by hand for the oni, kappa, kitsune and tanuki who take a stool. What you earn goes back into the shop. It is a solo project, still in development, with no public download yet.",
+      "You are a ramen chef who sleeps in a cardboard box behind your own shop. Each night you walk the block to buy ingredients, prep the kitchen, flip the sign to OPEN, and cook every bowl by hand for the oni, kappa, kitsune and tanuki who take a stool. What you earn goes back into the shop. It is still in development, with no public download yet.",
     stack: ["Unity", "C#", "Windows"],
     links: [
       { label: "Website", url: "https://benjaminwhiting.github.io/ramen-nights-site/" },

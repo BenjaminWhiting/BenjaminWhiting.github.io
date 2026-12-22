@@ -29,7 +29,7 @@ window.PROJECTS = [
     summary:
       "A co-op train robbery for up to four frog outlaws.",
     description:
-      "You and up to three friends ride up on giant frogs, leap onto the caboose and fight car by car toward the engine, through a clockwork police force that gets thicker the further you go. Grab what you can and make it back before the trains part, or take on the Conductor for the whole train. Each player sets up their own outlaws, picks a gun and kit before every heist, and spends their share on better guns, skills and hats. It is still in development.",
+      "You and up to three friends ride up on giant frogs, leap onto the caboose and fight car by car toward the engine. Grab what you can and make it back before the trains part, or fight all the way to the controls for the whole train. Each player sets up their own outlaws, picks a gun and kit before every heist, and spends their share on better guns, skills and hats. It is still in development.",
     stack: ["Godot 4.8", "GDScript", "Blender", "Claude Code"],
     links: [
       { label: "Website", url: "https://benjaminwhiting.github.io/Ironheist-site/" },
